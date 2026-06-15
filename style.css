@@ -1,0 +1,1009 @@
+@font-face {
+    font-family: 'Nasalization';
+    src: url('Fonts/nasalization-rg.ttf') format('woff2');
+font-weight: 400;
+font-style: normal;
+font-display: swap;
+}
+/* Основные стили для всего тела страницы */
+body {
+    font-family: "Finlandica", sans-serif; /* Шрифт */
+    background-color: #ffffff; /* Цвет фона */
+    margin: 0;
+    padding:0;
+}
+.blogo{
+border: none;
+
+background: white;
+}
+
+h1{
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 48px;
+
+}
+.h11{
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 48px;
+        margin-top: 30px;
+    margin-bottom: 50px;
+}
+.h111{
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 48px;
+        margin-top: 30px;
+    margin-bottom: 50px;
+    margin-left: 100px;
+}
+block{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+h2{    
+    font-family:"Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    color: #0076DD;
+}
+menu{
+    display: flex;
+    -ms-flex-align: center;
+    background-color: #0076DD;
+    color: #ffffff;
+    padding: 29px;
+    padding-left: 100px;
+    padding-right: 100px;
+    justify-content: space-between;
+    margin-bottom: 0;
+}
+logo{
+ display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-gap: 10px; 
+}
+h3{
+   font-family:"Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    color: #0076DD;
+}
+button.button1{    
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #ffffff;
+}
+button.btn.btn-primary{
+   background-color: #01346F;
+    color: #ffffff;
+}
+button.btn.btn-primary11{
+   background-color: #01346F;
+    color: #ffffff;
+    width: 70%;
+    font-size: 32px;
+    height: 80px;
+}
+button.btn.btn-primary1{
+    background-color: #01346F;
+    color: #ffffff;
+}
+button.btn.btn-primary2
+{
+    font-family:"Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin-left: 510px;
+    margin-top: 300px;
+    width: 30%;
+    height: 10%;
+    background-color: #01346F;
+    color: #ffffff;
+}
+button2{    
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+}
+.button{
+    background-color: #0076DD;
+    border: none;
+  color: white;
+  padding: 3%;
+  
+    border-radius: 15px;
+}
+razdel1{
+    display: flex;
+
+}
+block{
+    padding-left: 100px;
+}
+h4{
+    font-family: "Nasalization";
+    color:#ffffff;
+    font-size: 40px;
+    margin: 0;
+}
+.h8{
+    font-family: "Nasalization";
+    color:#ffffff;
+    font-size: 50px;
+    margin-top: 30px;
+    text-align: center;
+}
+h5{
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+.card{
+    background-color: #0076DD;
+    width: 587px;
+    height: 328px;
+    padding-left: 39px;
+    padding-right: 39px;
+   box-shadow: 0 0 10px 10px #93CCFF;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-evenly;
+}
+card{
+    display: flex;
+    justify-content: space-around;
+}
+
+button.btn.btn-primary3{
+    background-color: #01346F;
+    color: #ffffff;
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 24px;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+    margin-top: 30px;
+}
+
+.button4{
+   background-color: #01346F;
+    color: #ffffff;
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 24px;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+    margin-bottom: 30px;
+}
+snoska{
+margin-right: 100px;
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 44px;
+}
+body1{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+razdel2{
+    margin-top: 73px;
+}
+.razdel3{
+    height: 500px;
+background-image: url(image/Group\ 15\ \(2\).png);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.razdel4{
+    place-self: center;
+    margin-top: 100px;
+}
+.razdel5{
+    background-color: #0076DD;
+    margin-top: 100px;
+}
+
+.h4{
+    padding-top: 48px;
+    place-self: center;
+}
+Danne{
+
+    display: flex;
+margin-top: 56px;
+    justify-content: space-between;
+}
+.vvod{
+    width: 347px;
+    height: 44px;
+    margin-top: 6px;
+    border: none;
+}
+.h5{
+margin-top: 19px
+}
+.vvod1{
+    width: 347px;
+    height: 228px;
+    margin-top: 6px;
+    border: none;
+}
+h6{
+      font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff; 
+    margin-top: 2px; 
+}
+.round-checkbox{
+border-radius: 100%;
+border-color: #ffffff;
+color: none;
+margin-top: 10px;
+}
+Danne3{
+      display: flex;
+    flex-direction: column;
+}
+lable{
+          font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff; 
+    margin-top: 2px; 
+}
+.razdel51{
+    margin-left: 200px;
+margin-right: 200px;
+display: flex;
+justify-content: space-between;
+    height: 924px;
+    flex-direction: column;
+}
+podval{
+    background-color: #0076DD;
+    height: 412px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+h7{
+          font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff; 
+    margin-bottom: 13px; 
+}
+colonna2{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+colonna3{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+contact{
+    grid-column: 3;
+    margin-right: 100px;
+    align-self: center;
+        text-align: -webkit-right;
+}
+contact1{
+margin-bottom: 30px;
+}
+
+.modal-body {
+    position: relative;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    padding: 1rem;
+
+background-color: #0076DD;
+display: flex;
+flex-direction: column;
+    align-items: center;
+}
+.btn-primary{
+     background-color: #ffffff;
+    color: #0076DD;
+    font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 24px;
+    border-radius: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border: none;
+    margin-bottom: 30px;
+}
+.modal-header{
+    background-color: #0076DD;
+}
+.modal-content{
+    width: 814px;
+    place-self: center;
+}
+.file1{
+    margin: 30px;
+}
+Danne33{
+display: flex;
+    flex-direction: column;
+    margin: 30px;
+}
+.carousel-control-prev {
+    left: -135px;
+    background-color:#0076DD;
+}
+.carousel.slide{
+    width: 50%;
+    display: flex;
+    place-self: center;
+    margin-bottom: 100px;
+}
+.carousel-control-next{
+     left: 775px;
+    background-color:#0076DD;   
+}
+brends{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.ocomp{
+    display: flex;
+    justify-content: space-around;
+margin-left: 100px;
+margin-right: 100px;
+}
+.h22{
+        font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+
+}
+.h2{
+            font-family:"Finlandica";
+    font-weight: 400;
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+
+}
+.h1111{
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+component1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+contract1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #0076DD;
+}
+.img1{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+razdel11{
+    display: flex;
+    flex-direction: row-reverse;
+}
+block11{
+        display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    flex-direction: column;
+        padding-right: 100px;
+}
+.h222{
+        font-family:"Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+    text-align: -webkit-right;
+}
+proverka{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+}
+company{
+    margin-right: 100px;
+    margin-left: 100px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+company2{
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+.img2{
+    align-self: center;
+        width: 75%;
+    margin-top: 30px;
+}
+.li1{
+        font-family:"Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+
+}
+analog{
+    background-image: url(image/Group\ 42.svg);
+    display: flex;
+    flex-direction: column;
+padding-right: 100px;
+padding-left: 100px;
+height: 610px;
+width: 1243px;
+    justify-self: anchor-center;
+}
+analog1{
+    display: flex;
+    margin-top: 100px;
+
+}
+analog2{
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 25px;
+    align-items: center;
+}
+h1.h{
+        font-family: "Nasalization";
+    color:#ffffff;
+    font-size: 40px;
+}
+h2.h2222{
+        font-family: "Finlandica";
+    color:#ffffff;
+    font-size: 24px;
+    text-align: -webkit-right;
+}
+.h33{
+            font-family: "Finlandica";
+    color:#ffffff;
+    font-size: 20px;
+    text-align: -webkit-left;
+}
+p{
+    grid-column: 2;
+    justify-self: anchor-center;
+}
+.bg-light {
+    background-color: #0076DD !important;
+}
+.navbar-light .navbar-nav .nav-link {
+          font-family: "Finlandica";
+    color:#ffffff;
+    font-size: 24px;
+}
+.navbar-light .navbar-nav .nav-link:focus, .navbar-light .navbar-nav .nav-link:hover {
+        text-decoration: underline;
+    color: white;
+
+}
+
+@media screen and (max-width: 426px){
+    logo{
+        position: absolute;
+        top: -9px;
+            z-index: 1;
+    }
+    .navbar-light .navbar-nav .nav-link {
+    font-family: "Finlandica";
+    color: #ffffff;
+    font-size: 18px;
+}
+    h3{
+        font-family: "Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    }
+    contact {
+    grid-column: 3;
+    margin-right: 15px;
+    align-self: center;
+    text-align: -webkit-right;
+}
+.navbar-toggler collapsed{
+    z-index: 1;
+}
+.img11111{
+    width: 50%;
+}
+.blogo{
+    border: none;
+    background:#0076DD;
+    padding-top: 12px;
+}
+    h1{
+        font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 20px;
+    text-align: -webkit-center;
+    }
+    block{
+        padding: 0;
+            margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 10px;
+        align-items: center;
+    }
+    .btn.btn-primary{
+        margin: inherit;
+        font-size: 15px;
+    }
+    card{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    justify-content: space-between;
+    height: 465px;
+    }
+    .card{
+        padding: 10px;
+        width: 80%;
+        height: 216px;
+    }
+    .h8 {
+    font-family: "Nasalization";
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 30px;
+    text-align: center;
+}
+.h5{
+      font-family: "finlandica";
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 10px;
+}
+    h4{
+        font-family: "Nasalization";
+    color: #ffffff;
+    font-size: 20px;
+    margin: 0;
+    }
+    h5{
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;}
+    h2{
+        font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 13px;
+    margin: 0;
+    padding: 10px;
+    color: #0076DD;
+    }
+    .razdel3{
+        background-image: url(image/Group\ 15.svg);
+        background-size: contain;
+height: 145px;
+        place-content: center;
+        text-align: -webkit-center;
+    }
+    }
+    button.btn.btn-primary2{
+        font-size: 15px;
+margin: 0%;
+    height: 34px;
+    bottom: -181px;
+    margin-top: 35px;
+    }
+    .razdel4{
+        place-self: center;
+    margin-top: 10px;
+    }
+    .razdel5{
+            background-color: #0076DD;
+    margin-top: 10px;
+
+    }
+    .razdel51{
+        margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: space-between;
+    /* height: 924px; */
+    flex-direction: column;
+    height: 1071px;
+    }
+    Danne {
+    display: flex;
+    margin-top: 15px;
+    justify-content: space-between;
+    flex-direction: column;}
+    .button4{
+        font-size: 16px;
+    }
+    lable {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    margin-top: 2px;
+}
+
+h6 {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    margin-top: 2px;
+}
+h7 {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    margin-top: 2px;
+}
+button.button1 {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 10px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #ffffff;
+}
+colonna1{
+    padding: 10px;
+}
+.img11{
+    display: none;
+}
+.img111{
+    width: 90%;
+    margin-left: 22px;
+    margin-bottom: 10px;
+}
+.vvod {
+    width: 322px;
+    height: 27px;
+    margin-top: 6px;
+    border: none;
+}
+podval{
+    background-color: #0076DD;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin-top: -11px;
+    height: auto;
+    margin-bottom: 0px
+}
+.img1111{
+    width: 45%;
+}
+colonna2{
+    padding: 10px;
+}
+colonna3{
+    padding: 5px;
+}
+.h11 {
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+button.btn.btn-primary11 {
+    background-color: #01346F;
+    color: #ffffff;
+    width: 70%;
+    font-size: 18px;
+    height: 40px;
+}
+.h2 {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+}
+.h1111 {
+    font-family: "Nasalization";
+    color: #0076DD;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+contract1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #0076DD;
+    margin-top: 20px;
+}
+.img11111{
+width: 45%;
+}
+.h222 {
+    font-family: "Finlandica"sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+        text-align: center;
+}
+block11 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 0;
+        margin-top: 10px;
+}
+proverka{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.img3{
+    width: 85%;
+}
+.h22{
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;
+}
+company {
+    margin-right: 30px;
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+.li1 {
+    font-family: "Finlandica";
+    font-weight: 400;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    color: #01346F;}
+.img2{
+    width: 100%;
+}
+h1.h{
+        font-family: "Nasalization";
+    color: #ffffff;
+    font-size: 24px;
+    
+}
+.h33 {
+    font-family: "Finlandica";
+    color: #ffffff;
+    font-size: 18px;
+    text-align: -webkit-left;
+    margin-bottom: 32px;
+}
+h2.h2222 {
+    font-family: "Finlandica";
+    color: #ffffff;
+    font-size: 20px;
+    text-align: -webkit-right;
+}
+analog1 {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+}
+analog2 {
+    display: flex;
+    flex-direction: column-reverse;
+    margin-top: 25px;
+    align-items: center;
+}
+analog{
+    display: flex;
+    flex-direction: column;
+    padding-right: 30px;
+    padding-left: 30px;
+    height: 610px;
+    width: 425px;
+    justify-self: anchor-center;
+}
+button.btn.btn-primary3{
+        background-color: white;
+    color: #0076DD;
+    width: 60%;
+    margin-top: 30px;
+}
+danne33{
+    width: 80%;
+
+}
+.modal-content {
+    width: 400px;
+    place-self: center;
+}  
+
+@media screen and (max-width: 376px){
+        h3 {
+        font-family: "Finlandica"sans-serif;
+        font-weight: 400;
+        font-size: 8px;
+        margin: 0;
+        padding: 0;
+        color: #ffffff;
+    }
+    h1{
+        font-size: 16px;
+    }
+    .vvod {
+        width: 232px;
+        height: 22px;
+        margin-top: 5px;
+        border: none;
+    }
+    .vvod1{
+        width: 232px;
+    height: 125px;
+    margin-top: 6px;
+    border: none;
+    }
+    .img111 {
+        width: 90%;
+        margin-left: 17px;
+        margin-bottom: 10px;
+    }
+        button.btn.btn-primary2 {
+        font-size: 15px;
+        height: 156px;
+        margin: 0%;
+        position: absolute;
+        left: 148px;
+        width: 84px;
+        height: 34px;
+        bottom: -202px;}
+        button.btn.btn-primary {
+    background-color: #01346F;
+    color: #ffffff;
+    margin-bottom: 20px;
+}  
+danne33{
+    width: 80%;
+
+}
+.modal-content {
+    width: 353px;
+    place-self: center;
+}  
+}
+@media screen and (max-width: 321px){
+        h3 {
+        font-family: "Finlandica"sans-serif;
+        font-weight: 400;
+        font-size: 8px;
+        margin: 0;
+        padding: 0;
+        color: #ffffff;
+    }
+    h1{
+        font-size: 16px;
+    }
+    .vvod {
+        width: 232px;
+        height: 22px;
+        margin-top: 5px;
+        border: none;
+    }
+    .vvod1{
+        width: 232px;
+    height: 125px;
+    margin-top: 6px;
+    border: none;
+    }
+    .img111 {
+        width: 90%;
+        margin-left: 17px;
+        margin-bottom: 10px;
+    }
+        button.btn.btn-primary2 {
+        font-size: 15px;
+        height: 156px;
+        margin: 0%;
+        position: absolute;
+        left: 118px;
+        width: 84px;
+        height: 34px;
+        bottom: -202px;}
+        button.btn.btn-primary {
+    background-color: #01346F;
+    color: #ffffff;
+    margin-bottom: 20px;
+} 
+danne33{
+    width: 80%;
+
+}
+.modal-content {
+    width: 300px;
+    place-self: center;
+}     
+}
